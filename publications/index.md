@@ -3,6 +3,12 @@
 
 ## Recent preprints
 
+- Chen, H., Reynders, J., Calderon, C. B., & Verguts, T. (2026). Testing causes prediction errors that expand hippocampal representations. [BioArxiv.](https://www.biorxiv.org/content/10.64898/2026.12.02.770731v1)
+
+- Hu., S., Verguts, T., & Nozari, N. (2026). A learning account of cognitive control in word production: A path to new insights in the domain-generality of control. [PsyArxiv.](https://www.psyarxiv.org/preprint/kg8f2/v1)
+
+- Dolci, C., Verguts, T., Louter, W. J., Santandrea, E., & Böhler, C. N. (2026). Common attention mechanisms but distinct computational dynamics, across statistical and reward learning. [BioArxiv.](https://doi.org/10.64898/2026.11.04.764241)
+
 - Goetmaeckers, F., Wu, C,, Verguts, T., & Braem, S. (2026). Environment-sensitive generalization and exploration strategies. [PsyArxiv.](https://osf.io/preprints/psyarxiv/35gvn_v1)
   
 - Reynders, J., Verguts, T., & Braem, S. (2026). Diverse mechanisms of adaptive variability in human behavior. [PsyArxiv.](https://osf.io/preprints/psyarxiv/9wsxa_v1) 
