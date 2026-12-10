@@ -2,12 +2,12 @@
 
 1. [Principal investigator](#principal-investigator)
 2. [Post-doctoral researchers](#post-doctoral-researchers)
-3. [PhD researchers](#phd-researchers)
     - [Haopeng Chen](#haopeng-chen)
+4. [PhD researchers](#phd-researchers)
     - [Xiaoyu Zhang](#xiaoyu-zhang)
     - [Mengting Xu](#mengting-xu)
-4. [Visiting researchers](#visiting-researchers)
-5. [Internship students](#internship-students)
+5. [Visiting researchers](#visiting-researchers)
+6. [Internship students](#internship-students)
     - [Jelle Goetschalckx](#jelle-goetschalckx)
     
    
@@ -32,17 +32,15 @@ How do humans learn? And how can they do that so efficiently, despite noisy, spa
 
 # Post-doctoral researchers
 
-Currently, we have no postdocs working in our lab.
-
-# PhD researchers
-
 ### Haopeng Chen
 
 <img src="/images/profile_pic_haopeng.jpg" alt="Haopeng Chen" max-width="50%" height="auto" align="left" hspace="10" vspace="10">
 
-My research topic is the behavioral and neural nature of the testing effect. The testing effect refers to the phenomenon that testing can help people reinforce the learned materials better than restudying. Although the testing effect has been demonstrated in many studies and holds major educational implications, its origin has remained unclear. Based on earlier empirical work and theory formation, we currently postulate that the testing effect derives from reward prediction error (RPE). To be specific, during testing, people will calculate their confidence in their answers and get feedback, which will trigger the RPE (feedback-confidence). Therefore, it might be the RPE triggered by testing that leads to the testing effect. We will try to investigate this postulation at both behavioral and neural (fMRI) levels.
+Although learning is typically viewed as the acquisition of new knowledge from the external world, adaptive agents can also learn without external feedback. However, how the human brain learns without external feedback remains unknown. We propose that self-supervised learning may be supported by the complementary learning between the hippocampus and the neocortex. The neocortex gradually integrates new information into existing knowledge without overwriting what has already been learned. In contrast, the hippocampus rapidly records new information but also quickly forgets old information. In the absence of external feedback, hippocampal replay may help integrate newly encoded information into stable neocortical knowledge, thereby supporting self-supervised learning. We will combine computational modelling, behavioural experiments, fMRI, and non-invasive ultrasound stimulation to investigate the above mechanism.
 
 <div itemscope itemtype="https://schema.org/Person"><a itemprop="sameAs" content="Haopeng.Chen@UGent.be" href="mailto:Haopeng.Chen@UGent.be" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="/images/mail_32x32.jpg" style="width:2em;margin-right:.5em;" alt="Mail icon">Haopeng.Chen@UGent.be</a></div>
+
+# PhD researchers
 
 ### Xiaoyu Zhang
 
