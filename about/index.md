@@ -6,6 +6,7 @@
 4. [PhD researchers](#phd-researchers)
     - [Xiaoyu Zhang](#xiaoyu-zhang)
     - [Mengting Xu](#mengting-xu)
+    - [Ward Claeys](#ward-claeys)
 5. [Visiting researchers](#visiting-researchers)
 6. [Internship students](#internship-students)
     - [Jelle Goetschalckx](#jelle-goetschalckx)
@@ -57,6 +58,15 @@ My research interest is how human attention works in learning different tasks an
 To adapt to an ever-changing environment, humans must maintain, update, and process external information over short time scales while simultaneously learning from experience to guide ongoing behavior. Working memory plays a crucial role in these cognitive processes by temporarily storing and manipulating information to support flexible decision-making and adaptive responses. However, how working memory processes are shaped or optimized over time remains underexplored. One promising perspective is that neural oscillations provide a mechanism for flexibly retaining and binding information in working memory. Inspired by this idea, we aim to develop an artificial neural network that incorporates oscillatory dynamics to gain deeper insights into the implementation of working memory. The model will be tested and refined using neural (e.g., EEG) and behavioral data to better understand how the brain integrates working memory processes across different time scales during cognitive tasks. This research is conducted in collaboration with Tom Verguts and Mehdi Senoussi.
 
 <div itemscope itemtype="https://schema.org/Person"><a itemprop="sameAs" content="Mengting.Xu@UGent.be" href="mailto:Mengting.Xu@UGent.be" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="/images/mail_32x32.jpg" style="width:2em;margin-right:.5em;" alt="Mail icon">Mengting.Xu@UGent.be</a></div>
+
+### Ward Claeys
+
+<img src="/images/profile_pic_Ward.jpeg" alt="Ward Claeys" max-width="50%" height="auto" align="left" hspace="10" vspace="10">
+
+We learn quite difficult things on a daily basis, which is an astonishing capacity. However, to learn these complex things, we usually build on already acquired knowledge; things we already learned when we were younger. Learning in a predefined order is called learning in a curriculum, where, usually, we structure information from easy to difficult. However, this way of structuring information is not the only way. As humans, we can also learn how to structure our information to learn as fast as possible; this is called curriculum learning. My research focuses on curriculum learning in humans and neural networks. I want to find out if there are parallels between them and how humans can optimize their learning.
+Apart from research, you can usually find me on another sports side-quest; such as training for a marathon, unexpectedly going on difficult hikes, doing gymnastics, or randomly go play volleyball. I, however, also enjoy reading a good fantasy book with a nice coffee for hours.
+
+<div itemscope itemtype="https://schema.org/Person"><a itemprop="sameAs" content="Ward.Claeys@UGent.be" href="mailto:Ward.Claeys@UGent.be" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="/images/mail_32x32.jpg" style="width:2em;margin-right:.5em;" alt="Mail icon">Ward.Claeys@UGent.be</a></div>
 
 # Visiting researchers
 
